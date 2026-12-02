@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35425.106
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InstalacaoMySQL", "InstalacaoMySQL\InstalacaoMySQL.csproj", "{CBAFC4C5-175C-4C28-BD42-EBEE3737E5C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBAFC4C5-175C-4C28-BD42-EBEE3737E5C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBAFC4C5-175C-4C28-BD42-EBEE3737E5C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBAFC4C5-175C-4C28-BD42-EBEE3737E5C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBAFC4C5-175C-4C28-BD42-EBEE3737E5C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {286DDAA3-E869-469A-957E-28B17EC2C0F4}
+	EndGlobalSection
+EndGlobal
