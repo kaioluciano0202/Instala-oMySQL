@@ -21,5 +21,15 @@ namespace InstalacaoMySQL
         {
 
         }
+
+        private void maskedTextBox2_MaskInputRejected(object sender, MaskInputRejectedEventArgs e)
+        {
+
+        }
+
+        private void Btn_Mensagem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
