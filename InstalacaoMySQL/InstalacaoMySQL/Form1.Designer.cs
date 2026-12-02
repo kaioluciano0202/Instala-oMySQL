@@ -29,6 +29,7 @@ namespace InstalacaoMySQL
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.Lbl_Titulo = new System.Windows.Forms.Label();
             this.Lbl_Telefone = new System.Windows.Forms.Label();
             this.Lbl_CPF = new System.Windows.Forms.Label();
@@ -39,6 +40,7 @@ namespace InstalacaoMySQL
             this.maskedTextBox1 = new System.Windows.Forms.MaskedTextBox();
             this.maskedTextBox2 = new System.Windows.Forms.MaskedTextBox();
             this.maskedTextBox3 = new System.Windows.Forms.MaskedTextBox();
+            this.notifyIcon1 = new System.Windows.Forms.NotifyIcon(this.components);
             this.SuspendLayout();
             // 
             // Lbl_Titulo
@@ -144,6 +146,11 @@ namespace InstalacaoMySQL
             this.maskedTextBox3.Size = new System.Drawing.Size(100, 20);
             this.maskedTextBox3.TabIndex = 9;
             // 
+            // notifyIcon1
+            // 
+            this.notifyIcon1.Text = "notifyIcon1";
+            this.notifyIcon1.Visible = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -180,6 +187,7 @@ namespace InstalacaoMySQL
         private System.Windows.Forms.MaskedTextBox maskedTextBox1;
         private System.Windows.Forms.MaskedTextBox maskedTextBox2;
         private System.Windows.Forms.MaskedTextBox maskedTextBox3;
+        private System.Windows.Forms.NotifyIcon notifyIcon1;
     }
 }
 
